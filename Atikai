@@ -1,0 +1,17 @@
+
+AtikAI/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── app/
+│   ├── build.gradle
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           └── java/
+│               └── com/
+│                   └── atik/
+│                       └── ai/
+│                           └── MainActivity.kt
+├── build.gradle
+└── settings.gradle
